@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">KlipSlide</string>
+    <string name="default_project_name">Proyek Slideshow</string>
+    <string name="action_template">Template</string>
+    <string name="action_export">Export</string>
+    <string name="tab_slide">Slide</string>
+    <string name="tab_teks">Teks</string>
+    <string name="tab_efek">Efek</string>
+    <string name="tab_musik">Musik</string>
+    <string name="tab_tema">Tema</string>
+    <string name="cd_play_pause">Putar atau jeda pratinjau</string>
+    <string name="cd_add_slide">Tambah foto dari galeri</string>
+    <string name="cd_duplicate_slide">Duplikat slide</string>
+    <string name="cd_delete_slide">Hapus slide</string>
+    <string name="cd_match_duration">Samakan durasi semua slide</string>
+    <string name="cd_move_left">Geser slide ke kiri</string>
+    <string name="cd_move_right">Geser slide ke kanan</string>
+    <string name="cd_rename_project">Ubah nama proyek</string>
+</resources>

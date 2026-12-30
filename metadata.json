@@ -1,0 +1,6 @@
+{
+  "name": "KlipSlide",
+  "description": "Editor video slideshow offline Android dengan 10 slide demo, 20 tema visual, 20 template, 20 transisi, teks overlay animasi, 10 musik synth Web/Audio lokal, dan export video MP4 720p/1080p tanpa server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
